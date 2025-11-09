@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "npccore",
+  "version": "${version}",
+  "name": "NPCCore",
+  "description": "NPCCore Rework",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/npccore/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.dark.npccore.client.NpccoreDataGenerator"
+    ],
+    "client": [
+      "com.dark.npccore.client.NpccoreClient"
+    ],
+    "main": [
+      "com.dark.npccore.Npccore"
+    ]
+  },
+  "mixins": [
+    "npccore.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
